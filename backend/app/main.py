@@ -4,7 +4,7 @@ from app.crud import create_note, delete_note, get_all_notes, get_note_by_id, up
 from app.schemas import NoteCreate, NoteInDB
 
 from fastapi.middleware.cors import CORSMiddleware
-scS
+
 
 
 #FastAPI 앱 인스턴스를 생성
