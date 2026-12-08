@@ -1,0 +1,5 @@
+.env
+venv/
+.verify-venv/
+__pycache__/
+*.pyc

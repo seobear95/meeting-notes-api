@@ -9,5 +9,6 @@ class NoteCreate(BaseModel):
 
 
 class NoteInDB(NoteCreate):
-    id:Optional[str] = Field(None, alias="_id")
+    # React가 수정·삭제할 수 있도록 API 응답에 일반적인 id 필드를 사용합니다.
+    id:Optional[str] = None
     created_at:datetime = Field(default_factory=datetime.now)
